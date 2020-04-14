@@ -24,4 +24,4 @@ await Notice.Instance.NotifyAsync(new NoticeOption()
 });
 ```
 
-Then you can see a notification show in the top left corner of the screen.
+Then you can see a notification show in the top right corner of the screen.
