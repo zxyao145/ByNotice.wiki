@@ -107,7 +107,7 @@ await  Notice.Instance.NotifyAsync(new NoticeOption()
 });
 ```
 
-# Custom Width(default is 300px) 
+# Custom Width
 Notification's default width is **300px**, NoticeOption has a property of **Width**, it accepts any width value string valid in css, such as:
 ```C#
 await Notice.Instance.NotifyAsync(new NoticeOption()
