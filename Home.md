@@ -181,7 +181,7 @@ await Notice.Instance.NotifyAsync(new NoticeOption()
 When the notification is hidden, brower will alert "OnClose".
 
 Demo:
-![onclose](https://github.com/zxyao145/ByNotice/blob/master/docMedia/OnClose Hook.gif)
+![onclose](https://github.com/zxyao145/ByNotice/blob/master/docMedia/OnCloseHook.gif)
 
 # All api options
 | **name**       | **type**             | **default**              | **describe**                                                 |
