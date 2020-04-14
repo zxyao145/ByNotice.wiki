@@ -25,6 +25,7 @@ await Notice.Instance.NotifyAsync(new NoticeOption()
 });
 ```
 Then you can see a notification show in the top right corner of the screen.
+![quickstart](https://github.com/zxyao145/ByNotice/blob/master/docMedia/quickstart.jpg)
 
 # IconType
 ByNotice has five icon styles: info, success, warning, error, and none, and the default style is info. You can change the icon through **NoticeOption.IconType**.
@@ -38,6 +39,24 @@ public enum IconType
     Error = 4
 };
 ```
+
+All IconType:
+
+default info
+![default-info](https://github.com/zxyao145/ByNotice/blob/master/docMedia/default-info.jpg)
+
+default success
+![default-success](https://github.com/zxyao145/ByNotice/blob/master/docMedia/default-success.jpg)
+
+default warning
+![default-warning](https://github.com/zxyao145/ByNotice/blob/master/docMedia/default-warning.jpg)
+
+default error
+![default-error](https://github.com/zxyao145/ByNotice/blob/master/docMedia/default-error.jpg)
+
+default none icon
+![default-info](https://github.com/zxyao145/ByNotice/blob/master/docMedia/default-none-icon.jpg)
+
 You can also customize Icon with **NoticeOption.CustomIconHtml**, and it accepts an HTML string value, such as:
 font icon
 ```C#
@@ -55,6 +74,11 @@ await Notice.Instance.NotifyAsync(new NoticeOption()
     ...
  });
 ```
+
+Demo:
+
+![custom-icon](https://github.com/zxyao145/ByNotice/blob/master/docMedia/custom-icon.jpg)
+
 # Notice Placement
 Notifications are allowed to appear in four corners of the screen, You can control it through attribute **Placement** in NoticeOption, which is Is an enumeration type(**NoticePlacement**), It can change where notifications appear. NoticePlacement is defined as follows:
 ```c#
@@ -86,6 +110,9 @@ await Notice.Instance.NotifyAsync(new NoticeOption()
 });
 ```
 
+Demo:
+![emphasize](https://github.com/zxyao145/ByNotice/blob/master/docMedia/emphasize.gif)
+
 # Colorful
 The default notification effect is a pure white background, and it has implemented a default set of background colors, you can control it through the **NoticeOption.IsColorful** property, which is a Boolean value. Its default value is **false**.
 ```c#
@@ -95,7 +122,26 @@ await Notice.Instance.NotifyAsync(new NoticeOption()
     ...
 });}
 ```
+
 Note that if `IconType = IconType.None`, it will not change.
+
+Demo:
+
+colorful info
+
+![colorful-info](https://github.com/zxyao145/ByNotice/blob/master/docMedia/colorful-info.jpg)
+
+colorful success
+
+![colorful-success](https://github.com/zxyao145/ByNotice/blob/master/docMedia/colorful-success.jpg)
+
+colorful warning
+
+![colorful-warning](https://github.com/zxyao145/ByNotice/blob/master/docMedia/colorful-warning.jpg)
+
+colorful error
+
+![colorful-error](https://github.com/zxyao145/ByNotice/blob/master/docMedia/colorful-error.jpg)
 
 # Keep time
 Notification's default display time is 5 seconds, it can be controlled through the **NoticeOption.KeepTime** property. `NoticeOption.KeepTime` is a `TimeSpan` object, and if `NoticeOption.KeepTime.TotalMilliseconds` less than or equal to 0, it will not hide automatically. The use method is as follows.
@@ -133,6 +179,9 @@ await Notice.Instance.NotifyAsync(new NoticeOption()
 });
 ```
 When the notification is hidden, brower will alert "OnClose".
+
+Demo:
+![onclose](https://github.com/zxyao145/ByNotice/blob/master/docMedia/OnClose Hook.gif)
 
 # All api options
 | **name**       | **type**             | **default**              | **describe**                                                 |
