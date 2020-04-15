@@ -1,4 +1,8 @@
+Sample site:
+[https://zxyao145.github.io/ByNotice/](https://zxyao145.github.io/ByNotice/)
+
 # Quick Start
+
 1. Install ByNotice from [nuget](https://www.nuget.org/packages/ByNotice/)
 ```powershell
 Install-Package ByNotice
